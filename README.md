@@ -1,5 +1,8 @@
 # "Eight Pigs" Q in interviews
 
+> [!NOTE]
+> 原账号 `ffftuanxxx` 因风控受限，面试八股已迁至[本仓库](https://github.com/jclljc/Most-frequently-asked-Eight-Pigs-Q-in-interviews)，后续更新以这里为准。
+
 本🥬🐔最近面试时遇到的一些常见八股整理，仅供参考。
 
 ## 📝 内容
